@@ -1,6 +1,5 @@
-<img width="1869" height="2268" alt="image" src="https://github.com/user-attachments/assets/d677c984-7752-49c3-8fb6-72f2e2c21c74" /># credit-risk-assessment-using-rule-based-ai
+credit-risk-assessment-using-rule-based-ai
 A rule-based AI project for credit risk assessment using Forward Chaining and Backward Chaining.
-
 # Credit Risk Assessment Using Rule-Based AI
 
 ## Dataset
@@ -24,3 +23,19 @@ pip install pandas numpy matplotlib scikit-learn
 4. Implement Forward Chaining
 5. Implement Backward Chaining
 6. Compare results using a graph
+
+## Run
+
+```bash
+python processone.py
+python processtwo.py
+python processthree.py
+python forward_chaining.py
+python backward_chaining.py
+python graph.py
+```
+
+## Results
+
+- Forward Chaining Accuracy: 76.03%
+- Backward Chaining Accuracy: 76.37%
