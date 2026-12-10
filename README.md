@@ -41,3 +41,6 @@ python graph.py
 
 - Forward Chaining Accuracy: 76.03%
 - Backward Chaining Accuracy: 76.37%
+
+Video folder Walkthrough
+https://drive.google.com/drive/folders/1TwzuKGzFY9OlgI-8xNqiB11utMHKcWJz?usp=sharing
